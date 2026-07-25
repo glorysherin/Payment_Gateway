@@ -1,0 +1,20 @@
+# Environment variables
+.env
+*.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Android
+.gradle/
+android/app/build/
+android/build/
+
+# OS
+.DS_Store
+
